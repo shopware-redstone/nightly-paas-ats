@@ -5575,16 +5575,16 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "2.6.0",
+            "version": "2.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "516c0ce982f41343e4bb18dd6aa503a2d1fa72d0"
+                "reference": "1bc0488cf416c438c4b2194bebf57840f16c1eb6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/516c0ce982f41343e4bb18dd6aa503a2d1fa72d0",
-                "reference": "516c0ce982f41343e4bb18dd6aa503a2d1fa72d0",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/1bc0488cf416c438c4b2194bebf57840f16c1eb6",
+                "reference": "1bc0488cf416c438c4b2194bebf57840f16c1eb6",
                 "shasum": ""
             },
             "require": {
@@ -5616,10 +5616,10 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.0"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.1"
             },
-            "time": "2026-12-01T16:31:50+00:00",
-            "published-time": "2026-12-01T16:33:19+00:00"
+            "time": "2026-12-03T16:54:54+00:00",
+            "published-time": "2026-12-03T17:01:37+00:00"
         },
         {
             "name": "psr/cache",
@@ -7290,12 +7290,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/shopware/shopware.git",
-                "reference": "4459fa32c4ba86efd062e19f46b349a02f1f3462"
+                "reference": "d2b49ddc53e63796f50da4134b976c19d17ca258"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shopware/shopware/zipball/4459fa32c4ba86efd062e19f46b349a02f1f3462",
-                "reference": "4459fa32c4ba86efd062e19f46b349a02f1f3462",
+                "url": "https://api.github.com/repos/shopware/shopware/zipball/d2b49ddc53e63796f50da4134b976c19d17ca258",
+                "reference": "d2b49ddc53e63796f50da4134b976c19d17ca258",
                 "shasum": ""
             },
             "require": {
@@ -7531,8 +7531,8 @@
                 "source": "https://github.com/shopware/shopware/tree/trunk",
                 "wiki": "https://developer.shopware.com"
             },
-            "time": "2026-12-03T02:42:46+00:00",
-            "published-time": "2026-12-03T02:58:35+00:00"
+            "time": "2026-12-03T19:05:23+00:00",
+            "published-time": "2026-12-03T19:24:21+00:00"
         },
         {
             "name": "shyim/opensearch-php-dsl",

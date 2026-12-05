@@ -6208,16 +6208,16 @@
         },
         {
             "name": "radebatz/type-info-extras",
-            "version": "1.0.16",
+            "version": "1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/DerManoMann/type-info-extras.git",
-                "reference": "f2415d2abbf014d1f511c37a87243c80e3da0547"
+                "reference": "e04e1f911f9f613c60cc3724de194048091ac83c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/DerManoMann/type-info-extras/zipball/f2415d2abbf014d1f511c37a87243c80e3da0547",
-                "reference": "f2415d2abbf014d1f511c37a87243c80e3da0547",
+                "url": "https://api.github.com/repos/DerManoMann/type-info-extras/zipball/e04e1f911f9f613c60cc3724de194048091ac83c",
+                "reference": "e04e1f911f9f613c60cc3724de194048091ac83c",
                 "shasum": ""
             },
             "require": {
@@ -6265,10 +6265,10 @@
             ],
             "support": {
                 "issues": "https://github.com/DerManoMann/type-info-extras/issues",
-                "source": "https://github.com/DerManoMann/type-info-extras/tree/1.0.16"
+                "source": "https://github.com/DerManoMann/type-info-extras/tree/1.1.0"
             },
-            "time": "2026-11-19T23:35:25+00:00",
-            "published-time": "2026-11-19T23:44:22+00:00"
+            "time": "2026-12-05T01:40:31+00:00",
+            "published-time": "2026-12-05T01:42:37+00:00"
         },
         {
             "name": "ralouphie/getallheaders",
@@ -7290,12 +7290,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/shopware/shopware.git",
-                "reference": "d2b49ddc53e63796f50da4134b976c19d17ca258"
+                "reference": "b94396af6ed6a6a0f45fe67e9c7ab5b046ab21a0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shopware/shopware/zipball/d2b49ddc53e63796f50da4134b976c19d17ca258",
-                "reference": "d2b49ddc53e63796f50da4134b976c19d17ca258",
+                "url": "https://api.github.com/repos/shopware/shopware/zipball/b94396af6ed6a6a0f45fe67e9c7ab5b046ab21a0",
+                "reference": "b94396af6ed6a6a0f45fe67e9c7ab5b046ab21a0",
                 "shasum": ""
             },
             "require": {
@@ -7531,8 +7531,8 @@
                 "source": "https://github.com/shopware/shopware/tree/trunk",
                 "wiki": "https://developer.shopware.com"
             },
-            "time": "2026-12-03T19:05:23+00:00",
-            "published-time": "2026-12-03T19:24:21+00:00"
+            "time": "2026-12-04T19:50:14+00:00",
+            "published-time": "2026-12-04T20:08:00+00:00"
         },
         {
             "name": "shyim/opensearch-php-dsl",

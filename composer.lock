@@ -356,16 +356,16 @@
         },
         {
             "name": "composer/class-map-generator",
-            "version": "1.9.0",
+            "version": "1.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/class-map-generator.git",
-                "reference": "5fa48e0e1992ea8a786df3ceca80625c9a643b75"
+                "reference": "9369ec81fa9c31e5e971966898dda6007bb58a0a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/class-map-generator/zipball/5fa48e0e1992ea8a786df3ceca80625c9a643b75",
-                "reference": "5fa48e0e1992ea8a786df3ceca80625c9a643b75",
+                "url": "https://api.github.com/repos/composer/class-map-generator/zipball/9369ec81fa9c31e5e971966898dda6007bb58a0a",
+                "reference": "9369ec81fa9c31e5e971966898dda6007bb58a0a",
                 "shasum": ""
             },
             "require": {
@@ -409,7 +409,7 @@
             ],
             "support": {
                 "issues": "https://github.com/composer/class-map-generator/issues",
-                "source": "https://github.com/composer/class-map-generator/tree/1.9.0"
+                "source": "https://github.com/composer/class-map-generator/tree/1.9.1"
             },
             "funding": [
                 {
@@ -421,8 +421,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-03T10:10:19+00:00",
-            "published-time": "2026-11-03T10:12:49+00:00"
+            "time": "2026-12-14T10:38:23+00:00",
+            "published-time": "2026-12-14T10:50:02+00:00"
         },
         {
             "name": "composer/composer",
@@ -7287,12 +7287,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/shopware/shopware.git",
-                "reference": "79f2c935ca2b46036900dfffde7bf5731cde4d71"
+                "reference": "7a7113691debb7fe9b608f2ef3c81692b5431309"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shopware/shopware/zipball/79f2c935ca2b46036900dfffde7bf5731cde4d71",
-                "reference": "79f2c935ca2b46036900dfffde7bf5731cde4d71",
+                "url": "https://api.github.com/repos/shopware/shopware/zipball/7a7113691debb7fe9b608f2ef3c81692b5431309",
+                "reference": "7a7113691debb7fe9b608f2ef3c81692b5431309",
                 "shasum": ""
             },
             "require": {
@@ -7530,8 +7530,8 @@
                 "source": "https://github.com/shopware/shopware/tree/trunk",
                 "wiki": "https://developer.shopware.com"
             },
-            "time": "2026-12-14T09:27:52+00:00",
-            "published-time": "2026-12-14T09:27:56+00:00"
+            "time": "2026-12-14T11:16:43+00:00",
+            "published-time": "2026-12-14T11:54:17+00:00"
         },
         {
             "name": "shyim/opensearch-php-dsl",

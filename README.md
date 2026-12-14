@@ -23,7 +23,7 @@ PaaS application branches are separate because Shopware PaaS builds from the rep
 | Target | Branch | PaaS application | Composer constraint | Runs |
 | --- | --- | --- | --- | --- |
 | trunk | `paas/trunk` | `nightly-ats-trunk` | `dev-trunk` | Nightly + manual, deploy and ATS |
-| 6.6.x | `paas/6.6.x` | `nightly-ats-66x` | `6.6.x-dev` | Manual only, deploy only (ATS disabled until `*_V66` config exists) |
+| 6.6.x | `paas/6.6.x` | `nightly-ats-66x` | `6.6.x-dev` | Manual only, deploy and ATS (not scheduled until the 6.6.x baseline is green) |
 
 ## Required GitHub Configuration
 

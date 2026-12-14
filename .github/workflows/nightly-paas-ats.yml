@@ -62,8 +62,7 @@ jobs:
       paas_application: nightly-ats-66x
       shopware_ref: 6.6.x
       ats_config_suffix: V66
-      # Enable once ATS_APP_URL_V66 and ATS_SHOPWARE_*_V66 are configured.
-      run_ats: false
+      run_ats: true
       force: ${{ inputs.force || false }}
       notify_slack: ${{ inputs.notify_slack }}
     secrets: inherit

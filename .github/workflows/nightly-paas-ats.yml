@@ -53,9 +53,8 @@ jobs:
 
   v66:
     name: 6.6.x
-    # Starts after trunk so both targets' builds don't queue on PaaS at the same time.
-    needs: trunk
-    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.target == '6.6.x' || inputs.target == 'all') }}
+    # Runs in parallel with trunk: PaaS builds are queued per application (confirmed by PaaS infra).
+    if: github.event_name == 'workflow_dispatch' && (inputs.target == '6.6.x' || inputs.target == 'all')
     uses: ./.github/workflows/nightly-paas-ats-target.yml
     with:
       target: 6.6.x

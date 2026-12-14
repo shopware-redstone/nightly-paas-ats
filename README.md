@@ -61,9 +61,9 @@ The nightly workflow runs at `02:17 UTC`. It avoids minute `0` because GitHub Ac
 ATS jobs and Slack message, and a failure in one target does not skip the other.
 
 Manual runs (Actions → Nightly PaaS ATS → Run workflow) take a `target` input: `trunk`,
-`6.6.x` or `all`. With `all`, 6.6.x starts after trunk has finished so their PaaS builds
-do not queue at the same time. To test workflow changes before merging, pick the PR branch
-under "Use workflow from".
+`6.6.x` or `all`. With `all`, both targets run in parallel; PaaS queues builds per
+application, so they do not wait on each other. To test workflow changes before merging,
+pick the PR branch under "Use workflow from".
 
 For each target, the workflow:
 

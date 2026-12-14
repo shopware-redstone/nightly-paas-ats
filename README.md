@@ -20,9 +20,10 @@ PaaS application branches are separate because Shopware PaaS builds from the rep
 
 ## Current Target
 
-| Target | Branch | PaaS application | Composer constraint |
-| --- | --- | --- | --- |
-| trunk | `paas/trunk` | `nightly-ats-trunk` | `dev-trunk` |
+| Target | Branch | PaaS application | Composer constraint | Runs |
+| --- | --- | --- | --- | --- |
+| trunk | `paas/trunk` | `nightly-ats-trunk` | `dev-trunk` | Nightly + manual, deploy and ATS |
+| 6.6.x | `paas/6.6.x` | `nightly-ats-66x` | `6.6.x-dev` | Manual only, deploy and ATS (not scheduled until the 6.6.x baseline is green) |
 
 ## Required GitHub Configuration
 
@@ -54,6 +55,15 @@ apply PaaS-specific behavior once it supports that signal.
 ## Workflow
 
 The nightly workflow runs at `02:17 UTC`. It avoids minute `0` because GitHub Actions scheduled workflows are often delayed at the top of the hour.
+
+`nightly-paas-ats.yml` holds the schedule and the manual trigger. It calls the reusable
+`nightly-paas-ats-target.yml` once per target, so each target has its own deploy outputs,
+ATS jobs and Slack message, and a failure in one target does not skip the other.
+
+Manual runs (Actions → Nightly PaaS ATS → Run workflow) take a `target` input: `trunk`,
+`6.6.x` or `all`. With `all`, both targets run in parallel; PaaS queues builds per
+application, so they do not wait on each other. To test workflow changes before merging,
+pick the PR branch under "Use workflow from".
 
 For each target, the workflow:
 

@@ -11,6 +11,12 @@ app:
     - name: APP_URL
       value: "https://nightly-ats-66x-ad994520-bf4c-48c7-a1c2-75cc587335e9.production.shopware.shop"
       scope: RUN
+    # Temporary workaround, remove once PaaS infra fixes the forwarded header:
+    # this app does not receive X-Forwarded-Proto: https from the PaaS proxy (trunk does),
+    # so the admin builds http:// API URLs that the browser blocks as mixed content.
+    - name: CADDY_EXTRA_CONFIG
+      value: "request_header X-Forwarded-Proto https"
+      scope: RUN
 services:
   mysql:
     version: "8.0"

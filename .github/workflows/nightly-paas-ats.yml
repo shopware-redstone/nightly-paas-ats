@@ -27,12 +27,12 @@ on:
         default: true
         type: boolean
       shopware_ref:
-        description: "shopware/shopware branch, tag or commit for the test code (empty: trunk / 6.6.x)"
+        description: "shopware/shopware branch, tag or commit for the test code (empty: trunk / 6.6.x). Set: no deploy, no Slack"
         required: false
         default: ""
         type: string
       ats_tests:
-        description: "Only run these specs, space-separated file names or paths (empty: whole Platform suite)"
+        description: "Only run these specs, space-separated file names or paths (empty: whole Platform suite). Set: no deploy, no Slack"
         required: false
         default: ""
         type: string
@@ -58,8 +58,11 @@ jobs:
       ats_config_suffix: TRUNK
       run_ats: true
       ats_tests: ${{ inputs.ats_tests || '' }}
+      # Test-only runs (a shopware_ref or ats_tests is set) test what is deployed: no build, no deploy, no lock commit.
+      deploy: ${{ (inputs.shopware_ref || '') == '' && (inputs.ats_tests || '') == '' }}
       force: ${{ inputs.force || false }}
-      notify_slack: ${{ github.event_name != 'workflow_dispatch' || inputs.notify_slack }}
+      # Never post test-only runs to the nightly channel.
+      notify_slack: ${{ github.event_name != 'workflow_dispatch' || (inputs.notify_slack && (inputs.shopware_ref || '') == '' && (inputs.ats_tests || '') == '') }}
     secrets: inherit
 
   v66:
@@ -75,6 +78,8 @@ jobs:
       ats_config_suffix: V66
       run_ats: true
       ats_tests: ${{ inputs.ats_tests || '' }}
+      # Test-only runs (a shopware_ref or ats_tests is set) test what is deployed: no build, no deploy, no lock commit.
+      deploy: ${{ (inputs.shopware_ref || '') == '' && (inputs.ats_tests || '') == '' }}
       force: ${{ inputs.force || false }}
-      notify_slack: ${{ inputs.notify_slack }}
+      notify_slack: ${{ inputs.notify_slack && (inputs.shopware_ref || '') == '' && (inputs.ats_tests || '') == '' }}
     secrets: inherit

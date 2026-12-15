@@ -73,9 +73,10 @@ fill in the two optional fields:
 | `shopware_ref` | `test/my-fix-6.6.x` | Branch, tag or commit of `shopware/shopware` to take the tests from (empty: `trunk` / `6.6.x`) |
 | `ats_tests` | `FlowBuilderTemplates OrderPaymentLegalGuaranteeNotice` | Only run these specs: space-separated file names or paths, matched like `playwright test <filter>` (empty: whole Platform suite) |
 
-Use them with a single `target`, since a 6.6.x branch won't fit trunk, and turn off
-`notify_slack` so a partial run doesn't post to the nightly channel. A selection that matches
-no test fails the run instead of passing silently.
+Use them with a single `target`, since a 6.6.x branch won't fit trunk. As soon as either field
+is set, the run only tests: it skips `composer update`, the lock commit and the deploy, runs
+against the app as currently deployed, and never posts to Slack. A selection that matches no
+test fails the run instead of passing silently.
 
 For each target, the workflow:
 

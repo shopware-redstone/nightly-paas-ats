@@ -26,6 +26,16 @@ on:
         required: false
         default: true
         type: boolean
+      shopware_ref:
+        description: "shopware/shopware branch, tag or commit for the test code (empty: trunk / 6.6.x)"
+        required: false
+        default: ""
+        type: string
+      ats_tests:
+        description: "Only run these specs, space-separated file names or paths (empty: whole Platform suite)"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -44,9 +54,10 @@ jobs:
       target: trunk
       paas_branch: paas/trunk
       paas_application: nightly-ats-trunk
-      shopware_ref: trunk
+      shopware_ref: ${{ inputs.shopware_ref || 'trunk' }}
       ats_config_suffix: TRUNK
       run_ats: true
+      ats_tests: ${{ inputs.ats_tests || '' }}
       force: ${{ inputs.force || false }}
       notify_slack: ${{ github.event_name != 'workflow_dispatch' || inputs.notify_slack }}
     secrets: inherit
@@ -60,9 +71,10 @@ jobs:
       target: 6.6.x
       paas_branch: paas/6.6.x
       paas_application: nightly-ats-66x
-      shopware_ref: 6.6.x
+      shopware_ref: ${{ inputs.shopware_ref || '6.6.x' }}
       ats_config_suffix: V66
       run_ats: true
+      ats_tests: ${{ inputs.ats_tests || '' }}
       force: ${{ inputs.force || false }}
       notify_slack: ${{ inputs.notify_slack }}
     secrets: inherit

@@ -389,6 +389,14 @@ jobs:
           read -r -a ats_tests <<< "${ATS_TESTS}"
           selection_args=()
           if (( ${#ats_tests[@]} > 0 )); then
+            # Only spec filters are allowed: Playwright would read anything starting with "-" as an option
+            # (e.g. "--list" would list instead of run). A "--" separator doesn't help, Playwright then drops the filters.
+            for filter in "${ats_tests[@]}"; do
+              if [[ "$filter" == -* ]]; then
+                echo "::error::ats_tests only takes spec names or paths, not options: ${filter}"
+                exit 1
+              fi
+            done
             echo "Selected specs: ${ats_tests[*]}"
             # Fail instead of passing silently when the selection matches nothing at all.
             if ! npx playwright test --project=Platform --list "${ats_tests[@]}" | grep -q '›'; then

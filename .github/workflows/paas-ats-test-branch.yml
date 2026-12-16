@@ -1,0 +1,68 @@
+name: "PaaS ATS: test a branch"
+
+# Runs acceptance tests from any shopware/shopware branch, tag or commit against a PaaS
+# instance as it is currently deployed. Test-only: no composer update, no lock commit,
+# no deploy and no Slack post. Use it to check acceptance-test changes before they merge.
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "PaaS instance to test against"
+        required: true
+        default: 6.6.x
+        type: choice
+        options:
+          - 6.6.x
+          - trunk
+      shopware_ref:
+        description: "shopware/shopware branch, tag or commit for the test code (empty: the target's branch)"
+        required: false
+        default: ""
+        type: string
+      ats_tests:
+        description: "Only run these specs, space-separated file names or paths (empty: whole Platform suite)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+  actions: read
+
+# Shares the nightly group, so a test run never overlaps a nightly deploy on the same instances.
+concurrency:
+  group: nightly-paas-ats
+  cancel-in-progress: false
+
+jobs:
+  trunk:
+    name: trunk
+    if: inputs.target == 'trunk'
+    uses: ./.github/workflows/nightly-paas-ats-target.yml
+    with:
+      target: trunk
+      paas_branch: paas/trunk
+      paas_application: nightly-ats-trunk
+      shopware_ref: ${{ inputs.shopware_ref || 'trunk' }}
+      ats_config_suffix: TRUNK
+      run_ats: true
+      ats_tests: ${{ inputs.ats_tests }}
+      deploy: false
+      notify_slack: false
+    secrets: inherit
+
+  v66:
+    name: 6.6.x
+    if: inputs.target == '6.6.x'
+    uses: ./.github/workflows/nightly-paas-ats-target.yml
+    with:
+      target: 6.6.x
+      paas_branch: paas/6.6.x
+      paas_application: nightly-ats-66x
+      shopware_ref: ${{ inputs.shopware_ref || '6.6.x' }}
+      ats_config_suffix: V66
+      run_ats: true
+      ats_tests: ${{ inputs.ats_tests }}
+      deploy: false
+      notify_slack: false
+    secrets: inherit

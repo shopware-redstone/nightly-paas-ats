@@ -65,6 +65,22 @@ Manual runs (Actions → Nightly PaaS ATS → Run workflow) take a `target` inpu
 application, so they do not wait on each other. To test workflow changes before merging,
 pick the PR branch under "Use workflow from".
 
+### Testing a branch against PaaS
+
+To check acceptance-test changes against PaaS before they are merged in `shopware/shopware`, use
+the separate workflow **PaaS ATS: test a branch** (Actions → PaaS ATS: test a branch → Run workflow):
+
+| Field | Example | Effect |
+| --- | --- | --- |
+| `target` | `6.6.x` | Instance to test against: `nightly-ats-66x` or `nightly-ats-trunk` |
+| `shopware_ref` | `test/my-fix-6.6.x` | Branch, tag or commit of `shopware/shopware` to take the tests from (empty: the target's branch) |
+| `ats_tests` | `FlowBuilderTemplates OrderPaymentLegalGuaranteeNotice` | Only run these specs: space-separated file names or paths, matched like `playwright test <filter>` (empty: whole Platform suite) |
+
+It only tests the app as currently deployed: no `composer update`, no lock commit, no deploy,
+and no Slack post. It shares the nightly concurrency group, so it never overlaps a nightly
+deploy. A selection that matches no test, or an entry that looks like a Playwright option
+(`--list`, `-x`), fails the run instead of passing silently.
+
 For each target, the workflow:
 
 1. Checks out the target PaaS branch.

@@ -2,8 +2,7 @@ name: Nightly PaaS ATS
 
 on:
   schedule:
-    # Scheduled nightly at 04:00 UTC (07:00 GMT+3). GitHub may start later.
-    # The schedule runs trunk only; 6.6.x is manual until its ATS configuration exists.
+    # Scheduled nightly at 04:00 UTC (07:00 GMT+3) for trunk and 6.6.x, in parallel. GitHub may start later.
     - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
@@ -54,7 +53,7 @@ jobs:
   v66:
     name: 6.6.x
     # Runs in parallel with trunk: PaaS builds are queued per application (confirmed by PaaS infra).
-    if: github.event_name == 'workflow_dispatch' && (inputs.target == '6.6.x' || inputs.target == 'all')
+    if: github.event_name != 'workflow_dispatch' || inputs.target == '6.6.x' || inputs.target == 'all'
     uses: ./.github/workflows/nightly-paas-ats-target.yml
     with:
       target: 6.6.x
@@ -64,5 +63,5 @@ jobs:
       ats_config_suffix: V66
       run_ats: true
       force: ${{ inputs.force || false }}
-      notify_slack: ${{ inputs.notify_slack }}
+      notify_slack: ${{ github.event_name != 'workflow_dispatch' || inputs.notify_slack }}
     secrets: inherit

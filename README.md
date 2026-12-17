@@ -12,7 +12,7 @@ The workflow is intentionally split from `shopware/shopware`: this repo manages 
 
 - `main`: orchestration, workflows, and documentation.
 - `paas/trunk`: root-level PaaS application for `shopware/platform: dev-trunk`.
-- `paas/6.6.x`: planned root-level PaaS application for the maintained 6.6 branch.
+- `paas/6.6.x`: root-level PaaS application for `shopware/platform: 6.6.x-dev`.
 
 PaaS application branches are separate because Shopware PaaS builds from the repository root at a commit SHA. Keeping each target in its own branch lets each branch carry its own `composer.json`, `composer.lock`, and `.shopware-project.yaml` without mixing version-specific files.
 
@@ -23,7 +23,7 @@ PaaS application branches are separate because Shopware PaaS builds from the rep
 | Target | Branch | PaaS application | Composer constraint | Runs |
 | --- | --- | --- | --- | --- |
 | trunk | `paas/trunk` | `nightly-ats-trunk` | `dev-trunk` | Nightly + manual, deploy and ATS |
-| 6.6.x | `paas/6.6.x` | `nightly-ats-66x` | `6.6.x-dev` | Manual only, deploy and ATS (not scheduled until the 6.6.x baseline is green) |
+| 6.6.x | `paas/6.6.x` | `nightly-ats-66x` | `6.6.x-dev` | Nightly + manual, deploy and ATS |
 
 ## Required GitHub Configuration
 
@@ -54,7 +54,7 @@ apply PaaS-specific behavior once it supports that signal.
 
 ## Workflow
 
-The nightly workflow runs at `02:17 UTC`. It avoids minute `0` because GitHub Actions scheduled workflows are often delayed at the top of the hour.
+The nightly workflow runs at `04:00 UTC` (07:00 GMT+3) for both targets, in parallel. It used to run during the night, but PaaS node consolidation is more aggressive then and briefly disrupted Redis, so don't move it back. GitHub may start scheduled runs a little later than the cron time.
 
 `nightly-paas-ats.yml` holds the schedule and the manual trigger. It calls the reusable
 `nightly-paas-ats-target.yml` once per target, so each target has its own deploy outputs,

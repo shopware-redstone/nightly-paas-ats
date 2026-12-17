@@ -56,7 +56,8 @@ permissions:
 
 jobs:
   update-and-deploy:
-    name: Update and deploy ${{ matrix.name }}
+    # inputs.target, not matrix.name: a skipped job never expands its matrix, which left "${{ matrix.name }}" in the name.
+    name: Update and deploy ${{ inputs.target }}
     if: inputs.deploy
     runs-on: ubuntu-latest
     timeout-minutes: 90

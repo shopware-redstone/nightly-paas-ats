@@ -2119,16 +2119,16 @@
         },
         {
             "name": "google/protobuf",
-            "version": "v5.37.0",
+            "version": "v5.37.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/protocolbuffers/protobuf-php.git",
-                "reference": "c90b1e95d97591073661bdd7f0562fdc255a7ceb"
+                "reference": "6f62922d4227b0f6628e803c6c92fa852a46f0d9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/protocolbuffers/protobuf-php/zipball/c90b1e95d97591073661bdd7f0562fdc255a7ceb",
-                "reference": "c90b1e95d97591073661bdd7f0562fdc255a7ceb",
+                "url": "https://api.github.com/repos/protocolbuffers/protobuf-php/zipball/6f62922d4227b0f6628e803c6c92fa852a46f0d9",
+                "reference": "6f62922d4227b0f6628e803c6c92fa852a46f0d9",
                 "shasum": ""
             },
             "require": {
@@ -2157,10 +2157,10 @@
                 "proto"
             ],
             "support": {
-                "source": "https://github.com/protocolbuffers/protobuf-php/tree/v5.37.0"
+                "source": "https://github.com/protocolbuffers/protobuf-php/tree/v5.37.1"
             },
-            "time": "2026-12-09T15:19:27+00:00",
-            "published-time": "2026-12-09T15:19:35+00:00"
+            "time": "2026-12-18T18:07:40+00:00",
+            "published-time": "2026-12-18T18:07:48+00:00"
         },
         {
             "name": "grpc/grpc",
@@ -6650,12 +6650,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/shopware/shopware.git",
-                "reference": "5140eadafe056dadda644d4430c0acf4257bd4d3"
+                "reference": "68d151067d41f7b35a44c8c87a385ecc337f4d8f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shopware/shopware/zipball/5140eadafe056dadda644d4430c0acf4257bd4d3",
-                "reference": "5140eadafe056dadda644d4430c0acf4257bd4d3",
+                "url": "https://api.github.com/repos/shopware/shopware/zipball/68d151067d41f7b35a44c8c87a385ecc337f4d8f",
+                "reference": "68d151067d41f7b35a44c8c87a385ecc337f4d8f",
                 "shasum": ""
             },
             "require": {
@@ -6879,8 +6879,8 @@
                 "source": "https://github.com/shopware/shopware/tree/6.6.x",
                 "wiki": "https://developer.shopware.com"
             },
-            "time": "2026-12-17T13:27:54+00:00",
-            "published-time": "2026-12-17T13:45:23+00:00"
+            "time": "2026-12-18T13:08:12+00:00",
+            "published-time": "2026-12-18T13:25:47+00:00"
         },
         {
             "name": "shyim/opensearch-php-dsl",
@@ -9492,16 +9492,16 @@
         },
         {
             "name": "symfony/monolog-bundle",
-            "version": "v3.11.2",
+            "version": "v3.11.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/monolog-bundle.git",
-                "reference": "d87468010570b2ec766152184918ee8d267c7411"
+                "reference": "851b3b22b4b0dd7392dd0353133f32e9072d4ccf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/monolog-bundle/zipball/d87468010570b2ec766152184918ee8d267c7411",
-                "reference": "d87468010570b2ec766152184918ee8d267c7411",
+                "url": "https://api.github.com/repos/symfony/monolog-bundle/zipball/851b3b22b4b0dd7392dd0353133f32e9072d4ccf",
+                "reference": "851b3b22b4b0dd7392dd0353133f32e9072d4ccf",
                 "shasum": ""
             },
             "require": {
@@ -9548,7 +9548,7 @@
             ],
             "support": {
                 "issues": "https://github.com/symfony/monolog-bundle/issues",
-                "source": "https://github.com/symfony/monolog-bundle/tree/v3.11.2"
+                "source": "https://github.com/symfony/monolog-bundle/tree/v3.11.3"
             },
             "funding": [
                 {
@@ -9568,8 +9568,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-02T18:23:01+00:00",
-            "published-time": "2026-04-02T18:23:52+00:00"
+            "time": "2026-12-18T13:04:38+00:00",
+            "published-time": "2026-12-18T13:07:19+00:00"
         },
         {
             "name": "symfony/options-resolver",

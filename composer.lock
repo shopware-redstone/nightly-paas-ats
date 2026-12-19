@@ -7287,12 +7287,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/shopware/shopware.git",
-                "reference": "ce80b2b3db9bc81305ff7266aaed2e6df23b1739"
+                "reference": "c4b89492f911bde1389aca9c4ca0d6ec8811f1b9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shopware/shopware/zipball/ce80b2b3db9bc81305ff7266aaed2e6df23b1739",
-                "reference": "ce80b2b3db9bc81305ff7266aaed2e6df23b1739",
+                "url": "https://api.github.com/repos/shopware/shopware/zipball/c4b89492f911bde1389aca9c4ca0d6ec8811f1b9",
+                "reference": "c4b89492f911bde1389aca9c4ca0d6ec8811f1b9",
                 "shasum": ""
             },
             "require": {
@@ -7530,8 +7530,8 @@
                 "source": "https://github.com/shopware/shopware/tree/trunk",
                 "wiki": "https://developer.shopware.com"
             },
-            "time": "2026-12-18T01:12:46+00:00",
-            "published-time": "2026-12-18T01:29:24+00:00"
+            "time": "2026-12-18T21:16:09+00:00",
+            "published-time": "2026-12-18T21:31:59+00:00"
         },
         {
             "name": "shyim/opensearch-php-dsl",
@@ -10230,16 +10230,16 @@
         },
         {
             "name": "symfony/monolog-bundle",
-            "version": "v3.11.2",
+            "version": "v3.11.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/monolog-bundle.git",
-                "reference": "d87468010570b2ec766152184918ee8d267c7411"
+                "reference": "851b3b22b4b0dd7392dd0353133f32e9072d4ccf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/monolog-bundle/zipball/d87468010570b2ec766152184918ee8d267c7411",
-                "reference": "d87468010570b2ec766152184918ee8d267c7411",
+                "url": "https://api.github.com/repos/symfony/monolog-bundle/zipball/851b3b22b4b0dd7392dd0353133f32e9072d4ccf",
+                "reference": "851b3b22b4b0dd7392dd0353133f32e9072d4ccf",
                 "shasum": ""
             },
             "require": {
@@ -10286,7 +10286,7 @@
             ],
             "support": {
                 "issues": "https://github.com/symfony/monolog-bundle/issues",
-                "source": "https://github.com/symfony/monolog-bundle/tree/v3.11.2"
+                "source": "https://github.com/symfony/monolog-bundle/tree/v3.11.3"
             },
             "funding": [
                 {
@@ -10306,8 +10306,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-02T18:23:01+00:00",
-            "published-time": "2026-04-02T18:23:52+00:00"
+            "time": "2026-12-18T13:04:38+00:00",
+            "published-time": "2026-12-18T13:07:19+00:00"
         },
         {
             "name": "symfony/options-resolver",

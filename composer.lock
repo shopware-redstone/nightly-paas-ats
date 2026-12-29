@@ -1633,16 +1633,16 @@
         },
         {
             "name": "egulias/email-validator",
-            "version": "4.0.5",
+            "version": "4.0.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/egulias/EmailValidator.git",
-                "reference": "9bef884e12278a7b89b64adbfb9379c021d3c102"
+                "reference": "e5e9c9f956ab8539002cc7c5569f119cd7b599b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/egulias/EmailValidator/zipball/9bef884e12278a7b89b64adbfb9379c021d3c102",
-                "reference": "9bef884e12278a7b89b64adbfb9379c021d3c102",
+                "url": "https://api.github.com/repos/egulias/EmailValidator/zipball/e5e9c9f956ab8539002cc7c5569f119cd7b599b5",
+                "reference": "e5e9c9f956ab8539002cc7c5569f119cd7b599b5",
                 "shasum": ""
             },
             "require": {
@@ -1688,7 +1688,7 @@
             ],
             "support": {
                 "issues": "https://github.com/egulias/EmailValidator/issues",
-                "source": "https://github.com/egulias/EmailValidator/tree/4.0.5"
+                "source": "https://github.com/egulias/EmailValidator/tree/4.0.7"
             },
             "funding": [
                 {
@@ -1696,8 +1696,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-22T16:52:20+00:00",
-            "published-time": "2026-11-22T22:05:57+00:00"
+            "time": "2026-12-28T15:37:14+00:00",
+            "published-time": "2026-12-28T15:38:22+00:00"
         },
         {
             "name": "ezimuel/guzzlestreams",
@@ -3739,16 +3739,16 @@
         },
         {
             "name": "masterminds/html5",
-            "version": "2.13.0",
+            "version": "2.15.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Masterminds/html5-php.git",
-                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
+                "reference": "22508b6c6e2c2755476053289eb98a7241717519"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
-                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd",
+                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/22508b6c6e2c2755476053289eb98a7241717519",
+                "reference": "22508b6c6e2c2755476053289eb98a7241717519",
                 "shasum": ""
             },
             "require": {
@@ -3801,10 +3801,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Masterminds/html5-php/issues",
-                "source": "https://github.com/Masterminds/html5-php/tree/2.13.0"
+                "source": "https://github.com/Masterminds/html5-php/tree/2.15.1"
             },
-            "time": "2026-12-08T21:56:46+00:00",
-            "published-time": "2026-12-08T21:57:45+00:00"
+            "time": "2026-12-28T19:30:37+00:00",
+            "published-time": "2026-12-28T19:32:46+00:00"
         },
         {
             "name": "mcp/sdk",
@@ -7286,12 +7286,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/shopware/shopware.git",
-                "reference": "cb3c7fee502fb9cdf2476b951f3d9f1b46e30e4f"
+                "reference": "92382e4a3e4ca5d28da7b19c6e038d36fd41d782"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shopware/shopware/zipball/cb3c7fee502fb9cdf2476b951f3d9f1b46e30e4f",
-                "reference": "cb3c7fee502fb9cdf2476b951f3d9f1b46e30e4f",
+                "url": "https://api.github.com/repos/shopware/shopware/zipball/92382e4a3e4ca5d28da7b19c6e038d36fd41d782",
+                "reference": "92382e4a3e4ca5d28da7b19c6e038d36fd41d782",
                 "shasum": ""
             },
             "require": {
@@ -7529,8 +7529,8 @@
                 "source": "https://github.com/shopware/shopware/tree/trunk",
                 "wiki": "https://developer.shopware.com"
             },
-            "time": "2026-12-26T10:30:23+00:00",
-            "published-time": "2026-12-26T10:41:03+00:00"
+            "time": "2026-12-28T14:40:28+00:00",
+            "published-time": "2026-12-28T14:53:38+00:00"
         },
         {
             "name": "shyim/opensearch-php-dsl",
@@ -14291,16 +14291,16 @@
         },
         {
             "name": "zircote/swagger-php",
-            "version": "6.20.4",
+            "version": "6.20.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zircote/swagger-php.git",
-                "reference": "52063c0fbcc4067c037c05c85378f0b954d099aa"
+                "reference": "cbd9d7b5d3d6cd83239ecddde103052842a2ccfb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zircote/swagger-php/zipball/52063c0fbcc4067c037c05c85378f0b954d099aa",
-                "reference": "52063c0fbcc4067c037c05c85378f0b954d099aa",
+                "url": "https://api.github.com/repos/zircote/swagger-php/zipball/cbd9d7b5d3d6cd83239ecddde103052842a2ccfb",
+                "reference": "cbd9d7b5d3d6cd83239ecddde103052842a2ccfb",
                 "shasum": ""
             },
             "require": {
@@ -14372,7 +14372,7 @@
             ],
             "support": {
                 "issues": "https://github.com/zircote/swagger-php/issues",
-                "source": "https://github.com/zircote/swagger-php/tree/6.20.4"
+                "source": "https://github.com/zircote/swagger-php/tree/6.20.5"
             },
             "funding": [
                 {
@@ -14380,8 +14380,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-11T21:52:50+00:00",
-            "published-time": "2026-11-11T21:56:14+00:00"
+            "time": "2026-12-29T00:52:50+00:00",
+            "published-time": "2026-12-29T00:55:09+00:00"
         }
     ],
     "packages-dev": [],

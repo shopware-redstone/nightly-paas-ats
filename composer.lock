@@ -7286,12 +7286,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/shopware/shopware.git",
-                "reference": "92382e4a3e4ca5d28da7b19c6e038d36fd41d782"
+                "reference": "2d98d19b2966d207f6f61985770ae89cb88a22a5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shopware/shopware/zipball/92382e4a3e4ca5d28da7b19c6e038d36fd41d782",
-                "reference": "92382e4a3e4ca5d28da7b19c6e038d36fd41d782",
+                "url": "https://api.github.com/repos/shopware/shopware/zipball/2d98d19b2966d207f6f61985770ae89cb88a22a5",
+                "reference": "2d98d19b2966d207f6f61985770ae89cb88a22a5",
                 "shasum": ""
             },
             "require": {
@@ -7529,8 +7529,8 @@
                 "source": "https://github.com/shopware/shopware/tree/trunk",
                 "wiki": "https://developer.shopware.com"
             },
-            "time": "2026-12-28T14:40:28+00:00",
-            "published-time": "2026-12-28T14:53:38+00:00"
+            "time": "2026-12-30T01:31:09+00:00",
+            "published-time": "2026-12-30T01:41:28+00:00"
         },
         {
             "name": "shyim/opensearch-php-dsl",
